@@ -1,5 +1,5 @@
-Diabetes Detection Using Machine Learning
-
+**Diabetes Detection Using Machine Learning
+**
 This project focuses on building a machine learning–based diabetes prediction system using structured healthcare data. The goal is to identify whether a patient is likely to have diabetes based on medical attributes, helping demonstrate how ML can be applied to real-world clinical decision support (not claiming medical diagnosis, obviously).
 
 Problem Statement
